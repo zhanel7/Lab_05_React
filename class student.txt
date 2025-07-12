@@ -1,0 +1,18 @@
+class student:
+	def __init__(self, name, age, major):
+		self.name = name
+		self.age = age
+		self.major = major
+	def info(self):
+		return f"name: {self.name}, age: {self.age}, major: {self.major}"
+	def change(self, new_major):
+		self.major = new_major
+		return f"{self.name} мамандығын {self.major}-ға өзгертті"
+		
+student1 = student('Жанель',17 , 'Математика')
+student2 = student('Айым', 18, 'Информатика')
+
+print(student1.info())
+print(student2.info())
+print(student1.change('Ағылшын'))
+print(student1.info())
