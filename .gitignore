@@ -1,0 +1,18 @@
+@"
+
+task1/node_modules/
+task2/node_modules/
+
+
+*.log
+dist/
+dist-ssr/
+
+
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+"@ | Out-File -FilePath .gitignore -Encoding utf8
