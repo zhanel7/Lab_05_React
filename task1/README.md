@@ -9,3 +9,7 @@ SkillListProps:`skills:Skill[]`
 Опциональный проп `isActive` с дефолтным значением `true`
 `children` типизирован как `React.ReactNode`-принимает любой контент
 Для `SkillList` реализована условная стилизация в зависимости от уровня навыка
+
+- React 18
+- TypeScript
+- Vite
